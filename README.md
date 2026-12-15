@@ -1,4 +1,9 @@
-# volter
+<p>
+    <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo/volter-reversed.svg">
+    <img src="assets/logo/volter.svg" alt="Volter logo" width="280">
+    </picture>
+</p>
 
 [![PyPI version](https://img.shields.io/pypi/v/volter.svg)](https://pypi.org/project/volter/)
 [![Python versions](https://img.shields.io/pypi/pyversions/volter.svg)](https://img.shields.io/pypi/pyversions/volter.svg)

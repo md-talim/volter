@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Volter">
+  <title>Volter</title>
+  <g fill="#B44719">
+    <path d="M22 108h40l13.4 50q4 15 21 15h63.2q17 0 21-15L194 108h40l-16.08 60q-11 41-53 41H91.08q-42 0-53-41z"/>
+    <circle cx="148" cy="66" r="21"/>
+    <circle cx="111" cy="128" r="21"/>
+  </g>
+</svg>
